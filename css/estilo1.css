@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(20, 172, 66) ;
+
+}
+h1{
+    color: red ;
+}
+h2{
+    font-family: Impact ;
+}
+p{
+    background-color: yellow ;
+}
+img{
+    width: 100px ;
+    height: 100px ;
+}
+.prueba{
+    background-color: cyan ;
+    font-family:Georgia ;
+    font-size: 30px ;
+}
